@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yash Verma — AI Creative Director</title>
+<meta name="description" content="Yash Verma is an AI creative director and AI filmmaker: films, brand content, VFX and motion made with AI.">
+<meta property="og:title" content="Yash Verma — AI Creative Director">
+<meta property="og:image" content="media/yash.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
+
+</head>
+<body class="home">
+<header class="nav" id="nav">
+  <div class="nav__in">
+    <a class="brand" href="index.html">Yash Verma</a>
+    <nav aria-label="Main"><a href="index.html#work">Work</a><a href="index.html#brands">Brands</a><a href="index.html#about">About</a><a href="index.html#partners">Partners</a><a class="nav__cta" href="index.html#contact">Contact</a><button class="theme" id="theme" type="button" aria-label="Switch to dark mode"><svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></nav>
+  </div>
+</header>
+<main>
+<section class="hero" id="top">
+  <div class="wrap hero__in">
+    <div class="hero__txt">
+      <p class="avail" id="avail"></p>
+      <h1 id="headline"></h1>
+      <p class="role" id="role"></p>
+      <p class="intro" id="intro"></p>
+      <ul class="kpis" id="stats"></ul>
+      <p class="cta-links"><button class="btn" type="button" data-play="directors-reel">▶ Watch the reel</button><a class="link" href="#work">See the work ›</a></p>
+      <div class="feat" id="feat"></div>
+    </div>
+    <figure class="ph" id="ph"><span class="ph__b1"></span><span class="ph__b2"></span><i class="d1"></i><i class="d2"></i><i class="d3"></i><span class="ph__img"><img id="photo" alt=""></span><span class="ph__chips" id="phchips"></span></figure>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="ticker__t" id="mq"></div></div>
+
+<section class="films" id="work">
+  <div class="wrap films__head"><p class="eyebrow">Selected work</p><h2>The best of what I make.</h2></div>
+  <div id="slides"></div>
+  <div class="wrap films__more"><a class="btn" href="work.html">See all work ›</a></div>
+</section>
+
+<section class="sec sec--brands" id="brands">
+  <div class="wrap"><p class="eyebrow">Brands</p><h2>Who I’ve worked with.</h2><ul class="wall" id="brandlist"></ul></div>
+</section>
+
+<section class="sec sec--grey about" id="about">
+  <div class="wrap about__in">
+    <figure class="about__pic"><span class="about__frame"></span><img id="aboutphoto" alt=""><p class="about__tag" id="abouttag"></p></figure>
+    <div class="about__txt" id="abouttxt"></div>
+  </div>
+  <div class="wrap yt" id="yt"></div>
+</section>
+
+<section class="sec" id="partners">
+  <div class="wrap pwrap"><div class="ptxt"><p class="eyebrow">Official creative partner</p><h2>Built with the best tools in AI.</h2><ul class="partners" id="partnerlist"></ul><p class="also" id="also"></p></div><div class="amb" id="amb"></div></div>
+</section>
+
+<section class="sec contact" id="contact">
+  <div class="wrap cx"><p class="cx__kick"><i></i>Currently taking on select projects</p><h2 class="cx__h" id="cta"></h2><div id="contactlist"></div></div>
+</section>
+</main>
+<footer class="foot"><div class="wrap foot__in" id="foot"></div></footer>
+
+<dialog id="player" aria-label="Video player">
+  <button class="x" type="button" aria-label="Close">✕</button>
+  <video controls playsinline></video>
+  <p class="cap"></p>
+</dialog>
+
+<script src="content.js"></script>
+<script src="works.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

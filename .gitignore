@@ -1,0 +1,5 @@
+# macOS metadata (the external drive creates ._ files next to everything)
+._*
+.DS_Store
+# design comparison page, not part of the site
+variants.html
