@@ -63,7 +63,7 @@ window.SITE = {
   // ABOUT ME section. Replace the text when you send your page.
   about: {
     photo: "media/yash.jpg",
-    title: "Hi, I'm Yash.",
+    title: "Hi, I am Yash Verma.",
     lines: [
       "I make films with AI, and I make them like a director: story first, then cast, look, sound and the final cut. In 8+ years I've delivered 500+ projects and 10 vertical series for brands like Kuku TV, Seekho, Dashverse, Vertical TV and MyMuse.",
       "Today I consult at EverAI. Before that I led creative and content at Supercharge Life AI, Skil.AI and Inflection Point Ventures. I'm an ElevenLabs Ambassador, an official creative partner of Higgsfield, BytePlus, Dreamina and ImagineArt, and my work has been featured on DD India and 9XM.",
