@@ -25,13 +25,13 @@ window.SITE = {
   // best work on the home page, small grid (slug from works.js). You'll send the final list.
   top: [
     ["saraswati-lotus", "Saraswati on a white lotus, with veena, swan and waterfall: a devotional film with full score.", "CGI & VFX"],
+    ["one-more-lap", "An F1 film with an all-animal cast: ten years after a fiery crash, a scarred tiger races one more lap, straight through the fire.", "Original film · CGI & VFX"],
     ["jewellery-films", "Luxury jewellery films for our jewellery brand, from the set to the final frame.", "Jewellery"],
     ["ai-mythology-films", "Two giant-god mythology films: Shiva calls Vasuki at a snowbound Kedarnath, and a giant Hanuman rises for Shri Ram in a 1970s film look.", "CGI & VFX"],
     ["fated-to-the-dragon-king", "A fantasy vertical drama for Shortical, with the same characters locked in across all 43 episodes.", "Vertical drama · Shortical", "https://watch.showrizo.com/video/48"],
     ["neem-karoli-baba", "My own micro-drama series: true stories of Neem Karoli Baba's miracles. 10M+ views within 30 days of launch.", "Original micro-drama · 10M+ views", "https://www.youtube.com/playlist?list=PLOXBcSmP8MF4"],
     ["lyra-influencer", "Lyra, an AI influencer with one consistent face and style.", "AI avatar"],
-    ["my-lovely-inheritance", "A vertical drama series, with cast and continuity built entirely with AI.", "Vertical drama"],
-    ["wild", "One unbroken 45-second take: a man sprints through a city and turns into one wild animal after another.", "CGI & VFX"]
+    ["my-lovely-inheritance", "A vertical drama series, with cast and continuity built entirely with AI.", "Vertical drama"]
   ],
 
   // brands wall, 8 per row. icon: true = the logo is only a symbol, so the name is written next to it
